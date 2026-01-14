@@ -1,0 +1,20 @@
+# tfstateファイル（terraform配下すべて）
+**/*.tfstate
+**/*.tfstate.*
+
+# tfvarsファイル（環境変数など）
+**/*.tfvars
+
+# .terraformディレクトリ（全階層）
+**/.terraform/
+
+# 状態ファイル管理用ファイル
+/terraform/.terraform.lock.hcl
+.terraform.lock.hcl
+
+.gitattributes
+
+.pre-commit-config.yaml
+
+vars/secrets.yml
+inventory.ini
