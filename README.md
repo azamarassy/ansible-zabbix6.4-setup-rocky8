@@ -67,7 +67,7 @@ ansible-playbook -i your_inventory_file setup_zabbix.yml --ask-vault-pass
 | **PHP切り替え** | `dnf module switch-to php:7.4` | `shell` | 複雑なモジュール切り替えは `shell` で確実に実行。 |
 | **Zabbixインストール** | `dnf install zabbix-...` | `dnf` | リスト形式で複数のパッケージを一括指定。 |
 | **DB/ユーザー作成** | `mysql` (CREATE DATABASE...) | `mysql_db` / `mysql_user` | SQLを直接書かずに設定可能です。 |
-| **スキーマ作成** | `zcat ... | mysql ...` | `shell` | ファイル存在確認(`creates`)を付けて二重実行を防ぎます。 |
+| **スキーマ作成** | `zcat ...  mysql ...` | `shell` | ファイル存在確認(`creates`)を付けて二重実行を防ぎます。 |
 | **Configファイル修正** | `vi /etc/zabbix/...` | `lineinfile` | `regexp` で検索し、特定の行を置換・追記します。 |
 | **サービス一括起動** | `systemctl restart ...` | `systemctl` + `loop` | `loop` を使うことで複数のサービスを効率よく処理。 |
 
