@@ -1,6 +1,7 @@
 # Zabbix Server Setup Ansible Playbook
 
-Rocky Linux 8 上に Zabbix 6.4 および MariaDB 10.5 を自動インストール・設定するための Ansible Playbook です。
+Rocky Linux 8 上に Zabbix 6.4 および MariaDB 10.5 を自動インストール・設定するための Ansible Playbook です。  
+学習用サーバーまたはサーバーの前段に Palo Alto などの物理ファイアウォール（NGFW）が設置されているサーバーなどFirewalldやSELinuxを無効にしても問題ない環境を前提とします。
 
 ## 概要
 
